@@ -1,0 +1,22 @@
+<hibernate-configuration>
+<session-factory>
+
+    <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+    <property name="hibernate.connection.url">URL</property>
+    <property name="hibernate.connection.username">USERNAME</property>
+    <property name="hibernate.connection.password">PASSWORD</property>
+
+    <property name="hibernate.dialect">org.hibernate.dialect.MySQL8Dialect</property>
+
+    <property name="hibernate.show_sql">false</property>
+    <property name="hibernate.format_sql">false</property>
+
+
+
+    <property name="hibernate.hbm2ddl.auto">update</property>
+
+    <mapping class="com.bugtracker.entity.User"/>
+    <mapping class="com.bugtracker.entity.Bug"/>
+
+</session-factory>
+</hibernate-configuration>
